@@ -1,0 +1,70 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #1e40af;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(
+    120deg, #60a5fa, #2563eb
+  );
+
+  --vp-button-brand-bg: #2563eb;
+  --vp-button-brand-hover-bg: #1d4ed8;
+  --vp-button-brand-text: #ffffff;
+}
+
+.dark {
+  --vp-c-bg: #09090b;
+  --vp-c-bg-alt: #111827;
+  --vp-c-bg-soft: #151922;
+  --vp-c-brand-1: #60a5fa;
+  --vp-c-brand-2: #3b82f6;
+  --vp-c-brand-3: #2563eb;
+}
+
+.VPHero .name {
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.VPHero .text {
+  font-weight: 700;
+}
+
+.VPFeature {
+  border: 1px solid #64748b;
+  border-radius: 16px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.VPFeature:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6;
+}
+
+.VPButton {
+  border-radius: 10px !important;
+}
+
+.VPNavBar {
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc h1 {
+  color: var(--vp-c-brand-1);
+  font-size: 40px;
+}
+
+.vp-doc h2 {
+  color: var(--vp-c-brand-1);
+}
+
+@media (max-width: 768px) {
+  .vp-doc h1 {
+    font-size: 30px;
+  }
+
+  .VPHero .name {
+    letter-spacing: -1px;
+  }
+}
